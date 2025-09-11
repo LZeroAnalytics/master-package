@@ -1,13 +1,13 @@
 def run(plan, args):
     env = args["env"]
 
-    ethereum = import_module("github.com/LZeroAnalytics/ethereum-package@{}/main.star".format(env))
-    chainlink = import_module("github.com/LZeroAnalytics/chainlink-package@{}/main.star".format(env))
-    uniswap = import_module("github.com/LZeroAnalytics/uniswap-package@{}/main.star".format(env))
-    optimism = import_module("github.com/LZeroAnalytics/optimism-package@{}/main.star".format(env))
-    graph = import_module("github.com/LZeroAnalytics/graph-package@{}/main.star".format(env))
-    vrf = import_module("github.com/LZeroAnalytics/chainlink-vrf-package@{}/main.star".format(env))
-    dfns = import_module("github.com/LZeroAnalytics/dfns-package@{}/main.star".format(env))
+    ethereum = import_module("github.com/0xBloctopus/ethereum-package@{}/main.star".format(env))
+    chainlink = import_module("github.com/0xBloctopus/chainlink-package@{}/main.star".format(env))
+    uniswap = import_module("github.com/0xBloctopus/uniswap-package@{}/main.star".format(env))
+    optimism = import_module("github.com/0xBloctopus/optimism-package@{}/main.star".format(env))
+    graph = import_module("github.com/0xBloctopus/graph-package@{}/main.star".format(env))
+    vrf = import_module("github.com/0xBloctopus/chainlink-vrf-package@{}/main.star".format(env))
+    dfns = import_module("github.com/0xBloctopus/dfns-package@{}/main.star".format(env))
 
     clean_args = {key: val for key, val in args.items() if key not in ("optimism_params", "reset_state", "update_state", "update")}
     ethereum_args = {key: val for key, val in clean_args.items() if key != "plugins"}
